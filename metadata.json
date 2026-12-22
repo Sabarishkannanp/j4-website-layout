@@ -1,0 +1,6 @@
+{
+  "name": "J4 Men",
+  "description": "Modern menswear storefront for heavyweight hoodies, graphic t-shirts, overshirts, polos, and complete styled outfits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
